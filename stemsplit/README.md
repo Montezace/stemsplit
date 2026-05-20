@@ -1,4 +1,4 @@
-# 🎛 StemSplit
+#  StemSplit
 
 **AI-powered music stem separation.** Upload any audio file and get high-quality isolated stems — vocals and instrumental/beat — in seconds, powered by Meta's [Demucs](https://github.com/facebookresearch/demucs) model.
 
@@ -6,7 +6,7 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Status |
 |---|---|
@@ -24,7 +24,7 @@
 
 ---
 
-## 🗂 Project Structure
+##  Project Structure
 
 ```
 stemsplit/
@@ -126,7 +126,7 @@ docker compose up --build
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 ### Frontend → Vercel
 
